@@ -35,20 +35,13 @@
         },
         {
             "id": 3,
-            "position": "Inventory Management System",
-            "start_date": "Apr 2026",
-            "end_date": null,
-            "desc": "Developed a web-based inventory management application using the Laravel framework. Implemented the MVC architectural pattern, managed routing and controller logic, configured MySQL database table relationships, and generated inventory reports."
-        },
-        {
-            "id": 4,
             "position": "Mail Management Application",
             "start_date": "Jul 2025",
             "end_date": "Dec 2025",
             "desc": "Contributed to the development and maintenance of internal web pages and features using Django, optimizing data management and resolving system bugs"
         },
         {
-            "id": 5,
+            "id": 4,
             "position": "Application Performance Management (APM)",
             "start_date": "Jul 2025",
             "end_date": "Dec 2025",
