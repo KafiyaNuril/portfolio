@@ -8,7 +8,7 @@ interface Experience {
 }
 
 // Fetch data dari server API Nuxt 4
-const { data: dbData } = await useFetch('/api/portfolio')
+const { data: dbData, error, status } = await useFetch('/api/portfolio')
 const experiences = computed<Experience[]>(() => dbData.value?.experiences || [])
 
 // Formatters

@@ -17,7 +17,7 @@ const formattedPhone = computed(() => {
 });
 
 const userEmail = computed(() => user.value?.email || "");
-const userAddress = computed(() => (user.value?.address ? `${user.value.address}, Jawa Barat, Indonesia` : ""));
+const userAddress = computed(() => (user.value?.address ? `${user.value.address}` : ""));
 
 const mailtoLink = computed(() => {
   return user.value?.email ? `mailto:${user.value.email}` : "#";
