@@ -43,8 +43,6 @@
         {
             "id": 4,
             "position": "Application Performance Management (APM)",
-            "start_date": "Jul 2025",
-            "end_date": "Dec 2025",
             "desc": "Redeveloped the APM system interface using Nuxt.js and Vuetify into responsive, reusable components following corporate design standards."
         }
     ],
